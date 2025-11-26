@@ -76,7 +76,7 @@ Une fois le problème identifié :
   -nslookup www.woodytoys.lab
 
     
-    # exemple de commande
+  
     ```
   - Preuve :  
     ![Screenshot de validation](https://cdn.discordapp.com/attachments/585482563309535243/1443293404233601234/image.png?ex=69288b3a&is=692739ba&hm=3e1f82a0f325d36e0c5089a14304ed033db748cf28cedc137ea04737400690fd&)
