@@ -57,7 +57,7 @@ Sur base des indices, proposez une hypothèse expliquant le bug observé.
 - **Hypothèse :**  
   -Le résolveur DNS ne parvient pas à joindre le SOA car il n'écoute pas sur la bonne IP
 
-*Lien clair entre indices et hypothèse obligatoire.*
+**Lien clair entre indices et hypothèse obligatoire.**  
   -L'erreur NXDOMAIN observée par nslookup est causée par le fait que le serveur SOA ignore les requêtes arrivant sur son ip  
   -La non-possibilité de ping avec un nom de domaine en est une conséquence car le client ne peut pas recevoir l'information du résolveur si le SOA n'est pas joignable
 ---
