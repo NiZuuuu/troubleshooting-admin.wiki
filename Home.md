@@ -51,8 +51,8 @@ Après la description du bug vient la phase d'enquête. Vous devez récolter un 
 Sur base des indices, proposez une hypothèse expliquant le bug observé.  
 
 - **Indices récoltés :**  
-  - (Exemple : Wireshark montre que…)
-  - (Exemple : netstat indique que…)
+  - La commande nslookup retourne : server can't find www.woodytoys.lab: NXDOMAIN 
+  - La commande ping retourne : Name or service not known
 
 - **Hypothèse :**  
   - (Exemple : Le service X ne démarre pas car le port Y est déjà utilisé…)
@@ -66,6 +66,8 @@ Sur base des indices, proposez une hypothèse expliquant le bug observé.
 Une fois le problème identifié :
 
 - **Changements effectués :**  
+  -ouverture du fichier named.conf dans le serveur SOA
+  -ajout de l'ip du SOA dans le listen-on
  
 
 - **Validation de la résolution :**  
