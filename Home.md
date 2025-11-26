@@ -69,14 +69,17 @@ Une fois le problème identifié :
  
 
 - **Validation de la résolution :**  
-  -ping www.woodytoys.lab
-  - nslookup www.woodytoys.lab
+  -ping www.woodytoys.lab  
+  -nslookup www.woodytoys.lab
 
     
     # exemple de commande
     ```
   - Preuve :  
     ![Screenshot de validation](lien_vers_image)
+   https://cdn.discordapp.com/attachments/585482563309535243/1443293404233601234/image.png?ex=69288b3a&is=692739ba&hm=3e1f82a0f325d36e0c5089a14304ed033db748cf28cedc137ea04737400690fd&
+
+https://cdn.discordapp.com/attachments/585482563309535243/1443293316396355615/image.png?ex=69288b25&is=692739a5&hm=62836e29d02e95a992240257a39732d184a631a2ae5a992585356ef28f8f6498&
 
 ---
 
