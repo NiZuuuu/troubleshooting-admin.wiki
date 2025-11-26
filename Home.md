@@ -1,8 +1,10 @@
 # <Titre du travail>
 
-**Auteur(s) :**  Haulet Nicolas
-**Date :**  26/11/2025
-**Usage des IAGs :**  
+-**Auteur(s) :**  Haulet Nicolas
+-**Date :**  26/11/2025
+-**Situation 2
+-**Usage des IAGs :**  
+
 
 
 ---
@@ -24,7 +26,8 @@ Un bug report permet à l'utilisateur de documenter un problème afin que ceux q
 
 
 - **Bug observé :**  
-  server can't find 3.0.168.192.in-addr.arpa: NXDOMAIN
+  Nom du service inconnu lors d'un ping  
+  
 
 ---
 
@@ -34,29 +37,12 @@ Après la description du bug vient la phase d'enquête. Vous devez récolter un 
 
 ### Pour chaque outil utilisé :
 
-- **Nom de l'outil :**  
-- **Machine ou lien :**  
-- **Paramètres :**  
-- **Output attendu :**  
-- **Output obtenu :**  
-- **Analyse / déduction :**
-
-### Liste d’outils recommandés :
-
-- Wireshark  
-- netstat  
-- Logs du/des services concernés  
-
-### Autres outils possibles :
-
-- ping  
-- traceroute  
-- ip a  
-- dig / nslookup  
-- affichage de fichiers systèmes  
-- nmap  
-
-*Note : Au stade actuel, vous ne devez pas examiner les fichiers de configuration. Vos déductions guideront cette étape.*
+- **Nom de l'outil :** nslookup 
+- **Machine ou lien :** machine client vers serveur dns et soa
+- **Paramètres :** nslookup www.woodytoys.lab
+- **Output attendu :** adresse ip du serveur dns
+- **Output obtenu :** server can't find www.woodytoys.lab: NXDOMAIN
+- **Analyse / déduction :** le résolveur n'arrive pas à trouver le nom du domaine, il doit sans doute avoir un problème de liaison entre le résolveur et le SOA
 
 ---
 
@@ -80,10 +66,12 @@ Sur base des indices, proposez une hypothèse expliquant le bug observé.
 Une fois le problème identifié :
 
 - **Changements effectués :**  
-  ajout de l'ip du soa dans le listen-on dans le ficher de configuration bind
+ 
 
 - **Validation de la résolution :**  
-  - Commandes pour tester que le bug est résolu :  
+  -ping www.woodytoys.lab
+  - nslookup www.woodytoys.lab
+
     
     # exemple de commande
     ```
