@@ -1,7 +1,7 @@
 # <Titre du travail>
 
-**Auteur(s) :**  
-**Date :**  
+**Auteur(s) :**  Haulet Nicolas
+**Date :**  26/11/2025
 **Usage des IAGs :**  
 *Note : Si vous utilisez une IAG pour autre chose que la correction orthographique ou la formulation (ex : rédaction, aide à la résolution de problème, ...), vous devez insérer à la fin de votre rapport un compte-rendu de cet usage (ex : prompts + réponses).*
 
@@ -14,13 +14,17 @@ Un bug report permet à l'utilisateur de documenter un problème afin que ceux q
 ### Informations à fournir :
 
 - **Description du système :**  
-  (Quel OS, quelle version, quel logiciel, quelle version, etc.)
+  OS: Ubuntu 24.04.1 LTS
+  Logiciel : GNS3 2.2.49
+
 
 - **Circonstances du bug :**  
-  (Quelles étapes pour arriver au bug ? Quels inputs ?)
+  -Rentrer dans la console client
+  -nslookup 192.168.0.3
+
 
 - **Bug observé :**  
-  (Résultat obtenu vs résultat attendu)
+  server can't find 3.0.168.192.in-addr.arpa: NXDOMAIN
 
 ---
 
@@ -76,11 +80,11 @@ Sur base des indices, proposez une hypothèse expliquant le bug observé.
 Une fois le problème identifié :
 
 - **Changements effectués :**  
-  (Exemple : modification du fichier de configuration, redémarrage du service…)
+  ajout de l'ip du soa dans le listen-on dans le ficher de configuration bind
 
 - **Validation de la résolution :**  
   - Commandes pour tester que le bug est résolu :  
-    ```bash
+    
     # exemple de commande
     ```
   - Preuve :  
