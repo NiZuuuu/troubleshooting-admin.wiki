@@ -20,11 +20,11 @@
 
 - **Circonstances du bug :**  
 Pour reproduire le bug:  
-* Démarrer les deux postes clients et les différents serveurs    
-* Lancer la commande "dhcpd -d" sur le serveur dhcp  
-* Lancer la commande "named -g" sur le serveur DNS  
-* Lancer la commande "named -g" sur le serveur SOA  
-* Taper les commandes "postfix" et "dovecot" sur le serveur mail
+  * Démarrer les deux postes clients et les différents serveurs    
+  * Lancer la commande "dhcpd -d" sur le serveur dhcp  
+  * Lancer la commande "named -g" sur le serveur DNS  
+  * Lancer la commande "named -g" sur le serveur SOA  
+  * Taper les commandes "postfix" et "dovecot" sur le serveur mail
 
 
 
