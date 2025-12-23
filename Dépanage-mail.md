@@ -23,12 +23,13 @@
   * Lancer la commande "dhcpd -d" sur le serveur dhcp  
   * Lancer la commande "named -g" sur le serveur DNS  
   * Lancer la commande "named -g" sur le serveur SOA  
-  * Taper les commandes "postfix" et "dovecot" sur le serveur mail
+  * Taper les commandes "postfix" et "dovecot" sur le serveur mail  
 
 
 
 - **Bug observé :**  
-  Nom du service inconnu lors d'un ping  
+Pour observer le bug, il faut se rendre dans une console client, se connecter à l'utilisateur "toto", ensuite taper la commande "mutt", envoyer un mail à l'adresse tutu@woodytoys.lab. Le bug empêche l'envois du mail, en cause, l'accès au destinataire nous est refusé  
+   
   
 
 ---
