@@ -46,13 +46,15 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 <img width="913" height="677" alt="image" src="https://github.com/user-attachments/assets/3713b2e1-67e3-4e1e-a284-9cc0e9970a06" />  
   
 * Tous les services se lancent et fonctionnent bien sans problèmes  
-  * Dhcp <img width="810" height="572" alt="image" src="https://github.com/user-attachments/assets/816b4412-665f-4008-8f68-ac6ff514e1fc" />  
+  
+  
+  * Dhcp(dhcpd -d) <img width="810" height="572" alt="image" src="https://github.com/user-attachments/assets/816b4412-665f-4008-8f68-ac6ff514e1fc" />  
   
    
-  * Dns  <img width="811" height="399" alt="image" src="https://github.com/user-attachments/assets/7532747f-33b4-44b2-9818-4276d4bde903" />  
+  * Résolveur Dns (named -g)  <img width="811" height="399" alt="image" src="https://github.com/user-attachments/assets/7532747f-33b4-44b2-9818-4276d4bde903" />  
   
     
-  * Soa  <img width="803" height="118" alt="image" src="https://github.com/user-attachments/assets/4438cf33-bc6e-4e09-b3a9-38687b0c771a" />  
+  * Soa (named -g)  <img width="803" height="118" alt="image" src="https://github.com/user-attachments/assets/4438cf33-bc6e-4e09-b3a9-38687b0c771a" />  
   
     
   * Mail  
