@@ -107,7 +107,10 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 ## 4. Proposition de solution
 
 * Pour résoudre le bug, il faut se rendre dans le fichier de configuration /etc/postfix/main.cf et corrigé l'ip du réseau 18.168.0.0 fausse, pas l'ip 192.168.00, qui est l'ip correcte de l'architecture réseau  
-* Pour tester si le bug est résolu, on peut renvoyer un mail à tutu@woodytoys.lab depuis un poste client avec l'utilisateur "toto" et voir si le mail s'envoie bel et bien
+* Pour tester si le bug est résolu, on peut renvoyer un mail à tutu@woodytoys.lab depuis un poste client avec l'utilisateur "toto" et voir si le mail s'envoie bel et bien  
+* Preuve  
+<img width="804" height="578" alt="image" src="https://github.com/user-attachments/assets/36cb9cb9-1796-46c6-9043-3b1f4978aa57" />
+
 
     
   
