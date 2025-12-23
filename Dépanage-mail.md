@@ -66,7 +66,11 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
   * Le port 25 SMTP écoute bien  
   * Le port 143 IMAP écoute bien  
   * Le port 110 POP écoute bien   
-<img width="816" height="379" alt="image" src="https://github.com/user-attachments/assets/01c877ba-b11e-4f91-8f4e-feb66827093b" />
+<img width="816" height="379" alt="image" src="https://github.com/user-attachments/assets/01c877ba-b11e-4f91-8f4e-feb66827093b" />  
+  
+* Capture Wireshark  
+<img width="1335" height="122" alt="image" src="https://github.com/user-attachments/assets/6e47df9a-3c76-4f33-8ce6-1d3abd24b0c0" />
+
 
 
 
