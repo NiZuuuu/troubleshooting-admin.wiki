@@ -98,7 +98,7 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
   * Après analyse de tous les indices, le bug survient certainement à cause d'une mauvaise configuration du fichier "postfix" du serveur mail  
   
 * Vérification  
-  * Apres vérification du fichier de configuration /etc/postfix*main.cf, on peut voir que le réseau n'est pas le bon. Car comme vu dans l'architecture réseau, ce dernier est 192.168.0.0 et non 182.168.0.0  
+  * Apres vérification du fichier de configuration /etc/postfix/main.cf, on peut voir que le réseau n'est pas le bon. Car comme vu dans l'architecture réseau, ce dernier est 192.168.0.0 et non 182.168.0.0  
 <img width="811" height="580" alt="image" src="https://github.com/user-attachments/assets/4b93047e-13d4-4574-8765-fb5f544afbaa" />
 
 
@@ -106,22 +106,14 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 
 ## 4. Proposition de solution
 
-Une fois le problème identifié :
-
-- **Changements effectués :**  
-  -ouverture du fichier named.conf dans le serveur SOA
-  -ajout de l'ip du SOA dans le listen-on
- 
-
-- **Validation de la résolution :**  
-  -ping www.woodytoys.lab  
-  -nslookup www.woodytoys.lab
+* Pour résoudre le bug, il faut se rendre dans le fichier de configuration /etc/postfix/main.cf et corrigé l'ip du réseau 18.168.0.0 fausse, pas l'ip 192.168.00, qui est l'ip correcte de l'architecture réseau  
+* Pour tester si le bug est résolu, on peut renvoyer un mail à tutu@woodytoys.lab depuis un poste client avec l'utilisateur "toto" et voir si le mail s'envoie bel et bien
 
     
   
     ```
   - Preuve :  
-    ![Screenshot de validation](https://cdn.discordapp.com/attachments/585482563309535243/1443293404233601234/image.png?ex=69288b3a&is=692739ba&hm=3e1f82a0f325d36e0c5089a14304ed033db748cf28cedc137ea04737400690fd&)
+    ![Screenshot de validation](<img width="804" height="578" alt="image" src="https://github.com/user-attachments/assets/f4ed716a-cf16-49bf-a5d9-2f25dc4ebc97" />)
    
 
 
