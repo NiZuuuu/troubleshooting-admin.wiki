@@ -88,11 +88,20 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 
 ## 3. Identification et description du problème
 
-Analyse des indices 
+* Analyse des indices 
   
-* Tous les services sont lancés et fonctionnent correctement comme montré dans les logs  
-* Les ports POP, SMTP et IMAP écoute bien comme montré par la commande "netstat"
-* Lors de l'envoi d'un mail, le serveur SMTP refuse le destinataire comme montré par la capture Wireshark
+  * Tous les services sont lancés et fonctionnent correctement comme montré dans les logs  
+  * Les ports POP, SMTP et IMAP écoute bien comme montré par la commande "netstat"
+  * Lors de l'envoi d'un mail, le serveur SMTP refuse le destinataire comme montré par la capture Wireshark  
+  
+* Hypothèse  
+  * Après analyse de tous les indices, le bug survient certainement à cause d'une mauvaise configuration du fichier "postfix" du serveur mail  
+  
+*Vérification  
+  * Apres vérification du fichier de configuration /etc/postfix*main.cf, on peut voir que le réseau n'est pas le bon. Car comme vu dans l'architecture réseau, ce dernier est 192.168.0.0 et non 182.168.0.0  
+<img width="811" height="580" alt="image" src="https://github.com/user-attachments/assets/4b93047e-13d4-4574-8765-fb5f544afbaa" />
+
+
 ---
 
 ## 4. Proposition de solution
