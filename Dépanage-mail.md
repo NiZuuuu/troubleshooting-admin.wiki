@@ -58,8 +58,7 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
   * Mail  
     * Dovecot tourne bien  <img width="818" height="94" alt="image" src="https://github.com/user-attachments/assets/17ff9565-07ae-4bd4-b70a-9594e242c9b5" />  
 
-    * Postfix tourne bien en fond  
-<img width="720" height="47" alt="image" src="https://github.com/user-attachments/assets/85a76bfa-885d-4f02-bce4-aeeaa1f9dd46" />
+    * Postfix tourne bien en fond  <img width="720" height="47" alt="image" src="https://github.com/user-attachments/assets/85a76bfa-885d-4f02-bce4-aeeaa1f9dd46" />
 
 
 
