@@ -1,18 +1,16 @@
-# <Titre du travail>
+# <Troubleshooting mail>
 
 -**Auteur(s) :**  Haulet Nicolas    
--**Date :**  26/11/2025  
--**Situation :** 2  
--**Usage des IAGs :**  
+-**Date :**  23/12/2025  
+-**Situation :** 1  
+-**Usage des IAGs :** Aucune
 
 
 
 ---
 
-## 1. Bug Report
-
-Un bug report permet à l'utilisateur de documenter un problème afin que ceux qui s'occuperont de le résoudre disposent de suffisamment d'informations pour pouvoir reproduire le bug dans leur propre environnement de test.
-
+## 1. Bug Report  
+  
 ### Informations à fournir :
 
 - **Description du système :**  
@@ -21,8 +19,13 @@ Un bug report permet à l'utilisateur de documenter un problème afin que ceux q
 
 
 - **Circonstances du bug :**  
-  -Rentrer dans la console client
-  -nslookup 192.168.0.3
+Pour reproduire le bug:  
+* Démarrer les deux postes clients et les différents serveurs    
+* Lancer la commande "dhcpd -d" sur le serveur dhcp  
+* Lancer la commande "named -g" sur le serveur DNS  
+* Lancer la commande "named -g" sur le serveur SOA  
+* Taper les commandes "postfix" et "dovecot" sur le serveur mail
+
 
 
 - **Bug observé :**  
