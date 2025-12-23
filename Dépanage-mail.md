@@ -63,6 +63,9 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
     * Postfix tourne bien en fond  <img width="720" height="47" alt="image" src="https://github.com/user-attachments/assets/85a76bfa-885d-4f02-bce4-aeeaa1f9dd46" />  
   
 * Vérification avec "netstat -nlput"  
+  * Le port 25 SMTP écoute bien  
+  * Le port 143 IMAP écoute bien  
+  * Le port 110 POP écoute bien   
 <img width="816" height="379" alt="image" src="https://github.com/user-attachments/assets/01c877ba-b11e-4f91-8f4e-feb66827093b" />
 
 
