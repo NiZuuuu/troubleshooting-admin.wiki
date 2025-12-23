@@ -18,8 +18,7 @@
   Logiciel : GNS3 2.2.49
 
 
-- **Circonstances du bug :**  
-Pour reproduire le bug:  
+- **Circonstances du bug :**   
   * Démarrer les deux postes clients et les différents serveurs    
   * Lancer la commande "dhcpd -d" sur le serveur dhcp  
   * Lancer la commande "named -g" sur le serveur DNS  
