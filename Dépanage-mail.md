@@ -42,14 +42,11 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 
 Après la description du bug vient la phase d'enquête. Vous devez récolter un maximum d'indices pour faire la lumière sur le problème rencontré.
 
-### Pour chaque outil utilisé :
+*Utilisation de la commande "mutt" afin d'envoyer un mail    
 
-- **Nom de l'outil :** nslookup 
-- **Machine ou lien :** machine client vers serveur dns et soa
-- **Paramètres :** nslookup www.woodytoys.lab
-- **Output attendu :** adresse ip du serveur dns
-- **Output obtenu :** server can't find www.woodytoys.lab: NXDOMAIN
-- **Analyse / déduction :** le résolveur n'arrive pas à trouver le nom du domaine, il doit sans doute avoir un problème de liaison entre le résolveur et le SOA
+  *Résultat obtenu: le mail de s'envoie pas  
+<img width="913" height="677" alt="image" src="https://github.com/user-attachments/assets/3713b2e1-67e3-4e1e-a284-9cc0e9970a06" />
+
 
 ---
 
