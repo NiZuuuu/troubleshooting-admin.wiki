@@ -15,7 +15,11 @@
 
 - **Description du système :**  
   OS: Ubuntu 24.04.1 LTS
-  Logiciel : GNS3 2.2.49
+  Logiciel : GNS3 2.2.49  
+  
+- **Architecture réseau :** 
+<img width="633" height="501" alt="image" src="https://github.com/user-attachments/assets/7f8b6288-c92e-43e2-a402-0ecb7a98b516" />
+
 
 
 - **Circonstances du bug :**   
