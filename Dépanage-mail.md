@@ -40,7 +40,7 @@ Pour observer le bug, il faut se rendre dans une console client, se connecter à
 
 ## 2. Collecte des symptômes
 
-*Utilisation de la commande "mutt" afin d'envoyer un mail    
+* Utilisation de la commande "mutt" afin d'envoyer un mail    
 
   * Résultat obtenu: le mail de s'envoie pas  
 <img width="913" height="677" alt="image" src="https://github.com/user-attachments/assets/3713b2e1-67e3-4e1e-a284-9cc0e9970a06" />
